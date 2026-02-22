@@ -1,0 +1,52 @@
+/* Body Style */
+body{
+    font-family: 'Times New Roman';
+    background-color: #f4f4f4;
+    margin: 0;
+}
+
+/* Header */
+header{
+    text-align: center;
+    background-color: #333;
+    color: white;
+    padding: 20px;
+}
+
+/* Profile Box */
+.profile{
+    width: 400px;
+    margin: auto;              /* center align */
+    margin-top: 40px;
+    padding: 20px;             /* padding inside box */
+    border: 2px solid rgb(123, 100, 100);    /* border */
+    background-color: #704343; /* light background */
+    text-align: center;
+}
+
+/* Student Image */
+.profile img{
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;   /* rounded corners */
+}
+
+/* Name */
+.profile h2{
+    font-size: 24px;
+}
+
+/* Bio */
+.bio{
+    font-size: 1em;
+    margin-top: 10px;
+}
+
+/* Footer */
+footer{
+    text-align: center;
+    margin-top: 40px;
+    padding: 10px;
+    background-color: #53324e;
+    color: rgb(62, 137, 122);
+}
